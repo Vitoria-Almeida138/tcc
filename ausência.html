@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>De onde vem essa ausência?</title>
+
+  <style>
+     @font-face {
+      font-family: Titulo;
+      src: url('./Fontes/Philosopher-Bold.ttf') format('truetype');
+    }
+     @font-face {
+      font-family: Texto;
+      src: url('./Fontes/Mainlux-Light.otf') format('truetype');
+     }
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Texto, sans-serif;
+      background: radial-gradient(
+        circle at center,
+        rgba(255, 120, 140, 0.8) 0%, 
+        rgba(255, 190, 200, 0.6) 20%, 
+        rgba(253, 252, 251, 0.9) 60%, 
+        rgba(253, 252, 251, 1) 100%
+      );
+      color: #222;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 120px 20px 60px;
+      min-height: 100vh;
+    }
+
+    header {
+      width: 100%;
+      background-color: #800020;
+      color: #fff;
+      height: 85px; 
+      font-family: Titulo, sans-serif;
+      font-weight: 600;
+      font-size: 1.5rem;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    header img {
+      max-height: 70px; 
+      width: auto;
+      object-fit: contain;
+      transform: scale(2.9);
+      image-rendering: -webkit-optimize-contrast;
+    }
+
+    section {
+      background: #fff;
+      max-width: 900px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(128, 0, 32, 0.1);
+      padding: 40px 50px;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+
+    h1 {
+      color: #800020;
+      font-family: Titulo, sans-serif;
+      font-weight: 700;
+      font-size: 2.3rem;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+      border-left: 4px solid #800020;
+      padding-left: 15px;
+    }
+
+    a.voltar {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      color: #800020;
+      font-weight: 600;
+      border: 2px solid #800020;
+      padding: 10px 25px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    a.voltar:hover {
+      background-color: #800020;
+      color: #fff;
+    }
+
+    footer {
+      background-color: #800020;
+      color: #fff;
+      padding: 30px;
+      font-size: 0.95rem;
+      border-radius: 15px 15px 0 0;
+      width: 100%;
+      max-width: 900px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    footer img {
+      height: 65px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+      border-left: none;
+      padding-left: 0;
+      text-align: left;
+      width: 100%;
+    }
+
+    footer strong {
+      display: block;
+      font-family: Texto, sans-serif;
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        height: 65px;
+      }
+      header img {
+        max-height: 55px;
+        transform: scale(1.2);
+      }
+      footer img {
+        height: 50px;
+      }
+      h1 {
+        font-size: 1.9rem;
+      }
+      p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+  <header>
+    <img src="A.png" alt="Logo do site">
+  </header>
+
+  <section>
+    <h1>De onde vem essa ausência?</h1>
+    <p>
+      A ausência de mulheres negras na tecnologia no Brasil é fruto de um processo histórico de exclusão que remonta ao período da escravidão. Desde então, essas mulheres acumularam funções pesadas e subalternas atuando nas lavouras e nas casas-grandes, cuidando da manutenção doméstica e dos filhos das famílias brancas.
+    </p>
+
+    <p>
+      Com a abolição, em 1888, essa estrutura não foi rompida. A falta de políticas públicas efetivas manteve as mulheres negras afastadas da educação formal e das profissões de prestígio, concentrando-as em atividades de cuidado e serviços domésticos.
+    </p>
+
+    <p>
+      Enquanto mulheres brancas conquistavam espaço nas escolas, universidades e no mercado de trabalho, as negras permaneceram restritas a funções invisibilizadas e de pouco reconhecimento. <sup>[1]</sup> Esse legado histórico se reflete, ainda hoje, no acesso desigual à tecnologia e à inovação áreas marcadas pela predominância de homens brancos. <sup>[2]</sup>
+    </p>
+
+    <p>
+      A ausência histórica de mulheres negras nos espaços tecnológicos não é apenas uma questão de números, mas o reflexo de um sistema que, desde a escravidão, definiu quais corpos poderiam ocupar lugares de poder e conhecimento. As mesmas estruturas que restringiram essas mulheres ao trabalho doméstico e ao cuidado alheio continuam ecoando no presente, agora manifestadas em barreiras de acesso à educação, à formação técnica e à representatividade em setores de inovação <sup>[3]</sup>.
+    </p>
+
+    <p>
+      Mesmo com avanços sociais e maior visibilidade das pautas de diversidade, as marcas desse apagamento permanecem. No ambiente acadêmico e profissional da tecnologia, as mulheres negras seguem enfrentando uma dupla exclusão: de gênero e de raça. Enquanto as narrativas dominantes celebram a meritocracia, raramente reconhecem as contribuições históricas dessas profissionais ou criam condições reais para sua permanência e liderança <sup>[4]</sup>. Essa invisibilidade se manifesta não só na ausência de nomes reconhecidos, mas também na falta de referências e modelos que inspirem novas gerações a ingressarem nesse campo <sup>[5]</sup>.
+    </p>
+
+    <p>
+      Como aponta Kimberlé Crenshaw, ao introduzir o conceito de interseccionalidade, é essencial compreender que as desigualdades de gênero e raça não atuam de forma separada, mas se cruzam, moldando experiências únicas de exclusão <sup>[6]</sup>. Grada Kilomba também reforça essa reflexão ao afirmar que a mulher negra é o “outro do outro”, um corpo constantemente deslocado da centralidade do discurso, tanto no feminismo tradicional quanto nas pautas antirracistas <sup>[7]</sup>. Essa combinação faz com que, mesmo quando presentes, elas sejam frequentemente vistas como exceções ou ocupem cargos de menor visibilidade.
+    </p>
+
+    <p>
+      Os reflexos dessa ausência vão além dos números estatísticos eles impactam a própria forma como a tecnologia é pensada e construída. Quando determinados grupos são sistematicamente excluídos da criação e do desenvolvimento tecnológico, as ferramentas e soluções produzidas tendem a reproduzir os mesmos vieses e desigualdades que existem na sociedade <sup>[8]</sup>. Em outras palavras, a falta de diversidade na tecnologia não é apenas um problema de representatividade, mas também de qualidade e de justiça social. 
+    </p>
+
+    <p>
+      Reconhecer essa ausência é o primeiro passo para compreender que a inovação verdadeira só é possível quando inclui diferentes olhares, vivências e saberes. Trazer à luz as histórias e contribuições de mulheres negras na ciência e na tecnologia é um gesto político de reparação e de reconstrução da memória uma forma de reescrever a narrativa e mostrar que elas sempre estiveram presentes, ainda que a história tenha insistido em apagá-las <sup>[9]</sup>.
+    </p>
+
+    <p>
+      No IFBA – Campus Valença, essa realidade se repete de forma clara. A baixa presença de mulheres negras nos cursos da área tecnológica evidencia que a desigualdade não é apenas uma questão de quantidade, mas o reflexo de uma estrutura histórica que ainda restringe quem pode ocupar e transformar esses espaços de conhecimento.
+    </p>
+    <a class="voltar" href="index.html">← Voltar ao início</a>
+  </section>
+
+  <footer>
+  <img src="A.png" alt="Logo do site">
+  <div>
+    <p><strong>Referências</strong></p>
+    <p>[1] DA COSTA SILVA, L. <em>Mulher negra e trabalho doméstico no Brasil pós-abolição,</em> 2013.</p>
+    <p>[2] OLIVEIRA, S. <em>Mulheres negras e desigualdade no acesso à educação tecnológica,</em> s.d.</p>
+    <p>[3] SABOYA, M. <em>Relações de gênero e tecnologia: o lugar da mulher nas ciências exatas,</em> 2013.</p>
+    <p>[4] CRENSHAW, K. <em>Demarginalizing the Intersection of Race and Sex.</em> University of Chicago Legal Forum, 1989.</p>
+    <p>[5] KILOMBA, G. <em>Memórias da plantação: episódios de racismo cotidiano.</em> Rio de Janeiro: Cobogó, 2019.</p>
+    <p>[6] BOLTANSKI, L.; CHIAPELLO, È. <em>O novo espírito do capitalismo.</em> São Paulo: Martins Fontes, 2009.</p>
+    <p>[7] Projeto PretaLab. <em>Brecha tecnológica e representatividade de mulheres negras na tecnologia.</em> Disponível em: https://www.pretalab.com/</p>
+
+  </div>
+</footer>
+
+
+</body>
+</html>

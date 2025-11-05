@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reflexos dessa ausência</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    @font-face {
+      font-family: Titulo;
+      src: url('./Fontes/Philosopher-Bold.ttf') format('truetype');
+    }
+     @font-face {
+      font-family: Texto;
+      src: url('./Fontes/Mainlux-Light.otf') format('truetype');
+     }
+
+    body {
+      font-family: Texto, sans-serif;
+      background: radial-gradient(circle at center,
+        rgba(255, 120, 140, 0.8) 0%,
+        rgba(255, 190, 200, 0.6) 25%,
+        rgba(253, 252, 251, 0.95) 60%,
+        rgba(253, 252, 251, 1) 100%
+      );
+      color: #222;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 120px 20px 60px;
+      min-height: 100vh;
+    }
+
+    header {
+      width: 100%;
+      background-color: #800020;
+      color: #fff;
+      height: 85px;
+      font-family: Titulo, sans-serif;
+      font-weight: 600;
+      font-size: 1.5rem;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    header img { max-height: 70px; width: auto; object-fit: contain; transform: scale(2.9); }
+
+    section {
+      background: #fff;
+      max-width: 900px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(128, 0, 32, 0.1);
+      padding: 40px 50px;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+
+    h1 { color: #800020; font-family:Titulo, sans-serif; font-weight: 700; font-size: 2.89rem; text-align: center; margin-bottom: 25px; }
+
+    p { font-size: 1.2rem; margin-bottom: 15px; border-left: 4px solid #800020; padding-left: 15px; font-family: Texto; }
+
+    a.voltar {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      color: #800020;
+      font-weight: 600;
+      border: 2px solid #800020;
+      padding: 10px 25px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    a.voltar:hover { background-color: #800020; color: #fff; }
+
+    footer {
+      background-color: #800020;
+      color: #fff;
+      padding: 30px;
+      font-size: 0.95rem;
+      border-radius: 15px 15px 0 0;
+      width: 100%;
+      max-width: 900px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    footer img { height: 65px; width: auto; object-fit: contain; }
+
+    footer p { margin-bottom: 10px; border-left: none; padding-left: 0; text-align: left; width: 100%; font-size: 20px; }
+    
+    footer strong {
+      display: block;
+      font-family: Texto, sans-serif;
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    @media (max-width: 700px) {
+      header { height: 65px; }
+      header img { max-height: 55px; transform: scale(1.2); }
+      footer img { height: 50px; }
+      h1 { font-size: 1.9rem; }
+      p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="A.png" alt="Logo do site">
+  </header>
+
+  <section>
+    <h1>Reflexos dessa ausência</h1>
+
+    <p>
+      A ausência de mulheres negras no campo da tecnologia não pode ser compreendida apenas como uma lacuna numérica, mas como expressão de processos históricos de exclusão que atravessam raça, gênero e classe. Essa ausência produz reflexos significativos tanto no plano simbólico quanto no material.
+    </p>
+
+    <p>
+      No plano simbólico, a invisibilidade de mulheres negras em espaços de inovação tecnológica reforça estereótipos que associam a produção de conhecimento científico e tecnológico a sujeitos masculinos e brancos. Esse processo limita a construção de referências positivas para meninas e jovens negras, restringindo suas possibilidades de se reconhecerem como protagonistas legítimas nesse campo. A falta de representatividade impacta diretamente a forma como essas jovens percebem suas próprias potencialidades e trajetórias possíveis, o que contribui para a perpetuação de um ciclo de exclusão e sub-representação. <sup>[8]</sup>
+    </p>
+
+    <p>
+      No plano material, a homogeneidade dos grupos que desenvolvem tecnologias impacta diretamente a qualidade e a abrangência das soluções produzidas. A ausência de diversidade favorece a reprodução de vieses raciais e de gênero em algoritmos, sistemas de reconhecimento e plataformas digitais, perpetuando desigualdades sociais em vez de combatê-las. Quando as experiências e perspectivas de mulheres negras não são consideradas no processo de criação tecnológica, perdem-se oportunidades de construir ferramentas mais justas, acessíveis e sensíveis às diferentes realidades da sociedade brasileira. <sup>[8;9]</sup>
+    </p>
+
+    <p>
+      Portanto, discutir a ausência de mulheres negras na tecnologia é discutir também quem tem acesso à produção do futuro. A inserção e valorização dessas mulheres não é apenas uma questão de equidade, mas uma necessidade para o avanço de uma ciência e de uma tecnologia mais plural, ética e comprometida com a transformação social. Promover espaços de formação, incentivo e permanência para mulheres negras nesse campo significa reconhecer seus saberes e romper com estruturas históricas que limitaram seu protagonismo.
+    </p>
+
+    <a class="voltar" href="index.html">← Voltar ao início</a>
+  </section>
+
+  <footer>
+    <img src="A.png" alt="Logo do site no rodapé">
+    <div>
+      <p><strong>Referências</strong></p>
+      <p>[8] PROGRAMARIA. <em>Tecnologia e mulheres negras no Brasil: impactos na educação e no trabalho, s.d.  </em> Disponível em: https://www.programaria.org/tecnologia-e-mulheres-negras-no-brasil-impactos-na-educacao-e-no-trabalho</p>
+      <p>[9] CAD. PAGU. <em>Negras in tech: apropriação de tecnologias por mulheres negras como estratégias de resistência. SciELO Brasil, </em>2020. Disponível em: https://www.scielo.br/j/cpa/a/KqNnBn6nVKX6nBMZ7cj8VHC/?format=html</p>
+
+  </footer>
+
+</body>
+</html>

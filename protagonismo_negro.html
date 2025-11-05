@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplos de Protagonismo Negro</title>
+
+  
+  <style>
+    /* RESET */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    @font-face {
+      font-family: Titulo;
+      src: url('./Fontes/Philosopher-Bold.ttf') format('truetype');
+    }
+     @font-face {
+      font-family: Texto;
+      src: url('./Fontes/Mainlux-Light.otf') format('truetype');
+     }
+
+    /* BASE */
+    body {
+      font-family: Texto, sans-serif;
+      background: radial-gradient(circle at center,
+        rgba(255, 120, 140, 0.8) 0%,
+        rgba(255, 190, 200, 0.6) 20%,
+        rgba(253, 252, 251, 0.9) 60%,
+        rgba(253, 252, 251, 1) 100%);
+      color: #222;
+      line-height: 1.6;
+      padding: 120px 20px 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      width: 100%;
+      background-color: #800020;
+      color: #fff;
+      height: 85px;
+      font-family: Titulo, sans-serif;
+      font-weight: 600;
+      font-size: 1.5rem;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header img {
+      max-height: 70px;
+      width: auto;
+      object-fit: contain;
+      transform: scale(2.9);
+    }
+
+    .galeria {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 60px;
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .bloco {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(128, 0, 32, 0.1);
+      padding: 40px 50px;
+      width: 100%;
+      flex-wrap: wrap;
+    }
+
+    .texto {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .texto h2 {
+      font-family: Titulo, sans-serif;
+      font-size: 2.2rem;
+      color: #800020;
+      font-weight: 700;
+    }
+
+    .texto p {
+      font-size: 1.15rem;
+      color: #222020;
+      margin-bottom: 10px;
+    }
+
+     p strong {
+      display: block;
+      font-family: Texto, sans-serif;
+      font-size: 1.2rem;
+      margin-bottom: 1px;
+    }
+
+    .foto {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .foto img {
+      width: 300px;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 180px 180px 0 0;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .invertido { flex-direction: row-reverse; }
+
+    footer {
+      background-color: #800020;
+      color: #fff;
+      padding: 30px;
+      font-size: 0.95rem;
+      border-radius: 15px 15px 0 0;
+      width: 100%;
+      max-width: 900px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+      margin-top: 80px;
+    }
+
+    footer img {
+      height: 65px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    footer h3 {
+      font-size: 1.55rem;
+      margin-top: 10px;
+      margin-bottom: 8px;
+      text-align: left;
+      width: 100%;
+      font-weight: 700;
+    }
+
+    footer p {
+      margin: 4px 0;
+      text-align: justify;
+      width: 100%;
+    }
+
+    @media (max-width: 800px) {
+      .bloco { flex-direction: column; text-align: center; }
+      .foto img { width: 260px; height: 340px; }
+      .texto h2 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="A.png" alt="Logo do site">
+</header>
+
+<div class="galeria">
+
+  <div class="bloco">
+    <div class="texto">
+      <h2>Dorothy Vaughan</h2><br>
+      <p><strong>País:</strong> Estados Unidos.</p>
+      <p><strong>Área:</strong> Matemática e programação.</p>
+      <p><strong>Contribuição:</strong> Primeira supervisora negra da NASA. Especialista em programação FORTRAN, liderou a transição para computadores eletrônicos.</p>
+      <p><strong>Trajetória:</strong> Começou como “computadora humana” e tornou-se referência em ciência computacional.</p>
+    </div>
+    <div class="foto"><img src="Dorothy.png" alt="Dorothy Vaughan"></div>
+  </div>
+
+  <div class="bloco invertido">
+    <div class="texto">
+      <h2>Gladys West</h2><br>
+      <p><strong>País:</strong> Estados Unidos.</p>
+      <p><strong>Área:</strong> Matemática e geolocalização.</p>
+      <p><strong>Contribuição:</strong> Desenvolveu modelos matemáticos essenciais para o funcionamento do GPS.</p>
+      <p><strong>Trajetória:</strong> Cresceu em uma comunidade rural segregada e tornou-se uma das poucas mulheres negras a trabalhar como cientista na Marinha dos EUA.</p>
+    </div>
+    <div class="foto"><img src="Gladys.jpg" alt="Gladys West"></div>
+  </div>
+
+  <div class="bloco">
+    <div class="texto">
+      <h2>Jaqueline Goes de Jesus</h2><br>
+      <p><strong>País:</strong> Brasil.</p>
+      <p><strong>Área:</strong> Virologia e genômica.</p>
+      <p><strong>Contribuição:</strong> Liderou o sequenciamento genético do coronavírus no Brasil em tempo recorde, contribuindo para o rastreio da pandemia.</p>
+      <p><strong>Trajetória:</strong> Biomédica com doutorado em medicina tropical, atua na Fiocruz e em projetos de vigilância genômica.</p>
+    </div>
+    <div class="foto"><img src="Jaqueline.jpg" alt="Jaqueline Goes de Jesus"></div>
+  </div>
+
+  <div class="bloco invertido">
+    <div class="texto">
+      <h2>Katherine Johnson</h2><br>
+      <p><strong>País:</strong> Estados Unidos.</p>
+      <p><strong>Área:</strong> Matemática e física.</p>
+      <p><strong>Contribuição:</strong> Calculou trajetórias orbitais para missões da NASA, incluindo o voo de John Glenn e a missão Apollo 11 à Lua.</p>
+      <p><strong>Trajetória:</strong> Trabalhou por mais de 30 anos na NASA, enfrentando segregação racial e sexismo com excelência e precisão.</p>
+    </div>
+    <div class="foto"><img src="Katherine.jpg" alt="Katherine Johnson"></div>
+  </div>
+
+  <div class="bloco">
+    <div class="texto">
+      <h2>Kimberly Bryant</h2><br>
+      <p><strong>País:</strong> Estados Unidos.</p>
+      <p><strong>Área:</strong> Educação tecnológica e inclusão.</p>
+      <p><strong>Contribuição:</strong> Fundadora da Black Girls Code, organização que ensina programação para meninas negras.</p>
+      <p><strong>Trajetória:</strong> Engenheira elétrica com passagem por grandes empresas farmacêuticas e tecnológicas.</p>
+    </div>
+    <div class="foto"><img src="Kimberly.jpg" alt="Kimberly Bryant"></div>
+  </div>
+
+  <div class="bloco invertido">
+    <div class="texto">
+      <h2>Dr. Shirley Ann Jackson</h2><br>
+      <p><strong>País:</strong> Estados Unidos.</p>
+      <p><strong>Área:</strong> Física teórica.</p>
+      <p><strong>Contribuição:</strong> Suas pesquisas em telecomunicações ajudaram no desenvolvimento de tecnologias como fibra óptica e identificador de chamadas.</p>
+      <p><strong>Trajetória:</strong> Primeira mulher negra doutora pelo MIT em física.</p>
+    </div>
+    <div class="foto"><img src="Shirley.png" alt="Shirley Ann Jackson"></div>
+  </div>
+
+  <div class="bloco">
+    <div class="texto">
+      <h2>Sil Bahia</h2><br>
+      <p><strong>País:</strong> Brasil.</p>
+      <p><strong>Área:</strong> Comunicação digital e inovação social.</p>
+      <p><strong>Contribuição:</strong> Diretora da ONG Olabi e cofundadora da PretaLab, iniciativa que promove a inclusão de mulheres negras na tecnologia.</p>
+      <p><strong>Trajetória:</strong> Jornalista e programadora, atua na interseção entre tecnologia, raça e gênero.</p>
+    </div>
+    <div class="foto"><img src="Silvana.jpg" alt="Silvana Bahia"></div>
+  </div>
+
+  <div class="bloco invertido">
+    <div class="texto">
+      <h2>Sônia Guimarães</h2><br>
+      <p><strong>País:</strong>Brasil.</p>
+      <p><strong>Área:</strong> Física.</p>
+      <p><strong>Contribuição:</strong> Primeira mulher negra doutora em física no Brasil e professora do ITA.</p>
+      <p><strong>Trajetória:</strong> Atua na formação de engenheiros e na luta por inclusão racial na ciência.</p>
+    </div>
+    <div class="foto"><img src="Sonia.jpg" alt="Sônia Guimarães"></div>
+  </div>
+
+  <div class="bloco">
+    <div class="texto">
+      <h2>Dr. Teki Akuetteh Falconer</h2><br>
+      <p><strong>País:</strong>  Gana.</p>
+      <p><strong>Área:</strong> Direito digital e proteção de dados.</p>
+      <p><strong>Contribuição:</strong> Criadora da Lei de Proteção de Dados de Gana e fundadora do Africa Digital Rights’ Hub.</p>
+      <p><strong>Trajetória:</strong> Advogada especializada em tecnologia, atua na defesa dos direitos digitais no continente africano.</p>
+    </div>
+    <div class="foto"><img src="Teki.png" alt="Teki Akuetteh Falconer"></div>
+  </div>
+
+  <div class="bloco invertido">
+    <div class="texto">
+      <h2>Valerie Thomas</h2><br>
+      <p><strong>País:</strong> Estados Unidos.</p>
+      <p><strong>Área:</strong> Física e engenharia espacial.</p>
+      <p><strong>Contribuição:</strong> Inventora do transmissor de ilusão, tecnologia precursora de imagens 3D, usada pela NASA.</p>
+      <p><strong>Trajetória:</strong> Trabalhou por mais de 30 anos na NASA, liderando projetos de satélite e imagem digital.</p>
+    </div>
+    <div class="foto"><img src="Valerie.png" alt="Valerie Thomas"></div>
+  </div>
+
+</div>
+
+<footer>
+  <img src="A.png" alt="Logo do site">
+  <h3>Referências:</h3>
+  <p>Silvana Bahia criou a PretaLab para ver mais negras na tecnologia. <em>UOL Ecoa</em>, 2021. Disponível em: https://www.uol.com.br/ecoa/reportagens-especiais/causadores-silvana-bahia. Acesso em: 26 out. 2025.</p>
+  <p>Meet Kimberly. <em>Black Innovation Lab</em>, 2023. Disponível em: https://blackinnovationlab.org/meet-kimberly. Acesso em: 26 out. 2025.</p>
+  <p>FALCONER, Teki Akuetteh. Perfil profissional. <em>Africa Digital Rights Hub</em>, 2023. Disponível em: https://africadigitalrightshub.org/our-team/teki-akuetteh. Acesso em: 27 out. 2025.</p>
+  <p>Cientista que mapeou o genoma do coronavírus é homenageada pelo CNS. <em>Conselho Nacional de Saúde</em>, 2021. Disponível em: https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2021/dezembro/jaqueline-goes-de-jesus-cientista-que-mapeou-o-genoma-do-coronavirus-e-homenageada-pelo-cns. Acesso em: 26 out. 2025.</p>
+  <p>Conheça Sônia Guimarães, doutora em física e 1ª professora negra no ITA. <em>CNN Brasil</em>, 2021. Disponível em: https://www.cnnbrasil.com.br/educacao/conheca-sonia-guimaraes-doutora-em-fisica-e-1a-professora-negra-no-ita. Acesso em: 27 out. 2025.</p>
+  <p>Shirley Ann Jackson: exemplo máximo para mulheres na ciência. <em>Corrente Alternativa – UFBA</em>, 2021. Disponível em: https://peteletricaufba.github.io/corrente-alternativa/2021-08-25-shirley-ann-jackson-exemplo-maximo-para-mulheres-na-ciencia. Acesso em: 26 out. 2025.</p>
+  <p>Quem foi Katherine Johnson, cientista da NASA que inspirou filme. <em>Guia do Estudante</em>, 2020. Disponível em: https://guiadoestudante.abril.com.br/dica-cultural/quem-foi-katherine-johnson-cientista-da-nasa-que-inspirou-filme. Acesso em: 27 out. 2025.</p>
+  <p>A tecnologia 3D utilizada em filmes foi criada graças ao trabalho de Valerie Thomas. <em>Mundo Negro</em>, 2022. Disponível em: https://mundonegro.inf.br/a-tecnologia-3d-utilizada-em-filmes-foi-criada-gracas-ao-trabalho-de-uma-cientista-negra-valerie-thomas. Acesso em: 26 out. 2025.</p>
+  <p>Dorothy Vaughan: a primeira supervisora negra na história da NASA. <em>Eldorado</em>, 2021. Disponível em: https://www.eldorado.org.br/blog/quem-foi-dorothy-vaughan-a-primeira-supervisora-negra-na-historia-da-nasa. Acesso em: 26 out. 2025.</p>
+  <p>Dra Gladys West — uma das mentes por trás do GPS. <em>Meteorópole</em>, 2025. Disponível em: https://meteoropole.com.br/2025/03/dr7-gladys-west-uma-das-mentes-por-tras-do-gps. Acesso em: 27 out. 2025.</p>
+</footer>
+
+</body>
+</html>
